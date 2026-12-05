@@ -9,10 +9,11 @@
 | JSON Schema Draft 2020-12 self-check | Passed |
 | Example project structural and cross-field validation | Passed |
 | Positive/negative contract fixtures | 34/34 passed |
-| JSON files parsed | 4 passed |
+| JSON files parsed | 5 passed |
 | Python validator syntax | Passed |
 | Specification source-register references | 19 referenced identifiers resolve |
-| Repository Markdown relative links | 44 resolved, including 6 heading anchors |
+| Repository Markdown relative links | 50 resolved, including 6 heading anchors |
+| Studio preparation response | Proposed status, null grant/revision, empty bindings and not_started execution preserved |
 | Mermaid/code-fence balance | Passed |
 | Independent architecture and handoff review | Completed; nullable draft metadata, finalization state, variant minimum-SDK isolation and Python environment instructions corrected |
 
@@ -25,7 +26,9 @@
 
 ## Repository-document check
 
-The contract suite was rerun from the repository-root layout after the seed moved to docs/tiny916. All 34 fixtures passed. All 44 relative links in the seed and the new root README entry resolve; the check also resolved six heading anchors. Four JSON files parse, the validator passes Python syntax parsing, 19 specification reference identifiers resolve and Markdown code fences are balanced. Existing upstream README links were outside this documentation-link check.
+The contract suite was rerun from the repository-root layout after the seed moved to docs/tiny916. All 34 fixtures passed. After adding the Studio handoff, all 50 relative links in the seed and the new root README entry resolve, including six heading anchors, and all five JSON files parse. The earlier Python syntax and 19 specification-reference checks apply to unchanged validator/specification content. Markdown code fences remain balanced. Existing upstream README links were outside this documentation-link check.
+
+The Studio descriptor preserves the preparation tool's original structured response values. It has no attached execution authorization, source revision or bound capabilities. GitHub source evidence is recorded separately in STUDIO.md. This verifies a prepared document, not a connected or executing environment.
 
 The pinned jsonschema package metadata requires Python 3.10 or later; the instructions match that floor. The tests here ran with Python 3.12.16. SHA256SUMS.txt inventories the documentation seed for content comparison; it is not a signature or proof of native execution.
 

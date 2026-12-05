@@ -29,6 +29,7 @@ For the current engineering handoff, the next assignment is BUILD-01. Entreprene
 
 | You want to… | Start here |
 | --- | --- |
+| Continue through æ Studio · Agentic Environments | [Studio proposal and Codex handoff](STUDIO.md) |
 | Implement the first native player | [Engineering guide](ENGINEER_GUIDE.md) |
 | Build a product or service around it | [Entrepreneur guide](ENTREPRENEUR_GUIDE.md) |
 | Understand how the decisions were reached | [Process and handoff](PROCESS.md) |

@@ -3,6 +3,18 @@
 **TinyVLC916 · TÆ · recorded 2026-12-05**  
 This is the reusable engineering process behind [specification v0.2](SPECIFICATION.md). It preserves the reasons for the work, the evidence obtained and what another team must do next.
 
+## Entry prompt: 🚧#buildfromhere
+
+The principal named **🚧#buildfromhere** as the command prompt for this process. It gives the repository's start-here page an actionable meaning: resume from what is actually present and carry the next bounded increment through verification and handoff.
+
+1. Read the current repository instructions, branch state, continuity and evidence.
+2. Select the next task that serves the stated human objective and fits the established authorization.
+3. Perform the work, preserving existing assets and unrelated changes.
+4. Verify the actual outcome with checks appropriate to that task.
+5. Save the result, process, limitations and next bounded step in the repository.
+
+This is a natural-language command contract. It does not install a shell command or trigger a native build by itself. A documentation task needs documentation checks; a playback claim needs playback evidence. A blocked task produces an explicit blocker and required next input, not a completion claim.
+
 ## 1. Start with a human task
 
 The product direction grew from mobile 9:16 cockpit experiments, the tinyChimera916 vocal instrument, and the aiPODCAST.me goal of narrating #OpenSourceware. The larger ambition became a programmable media workspace built on VLC, with TinyFFMPEG916 for transformations.

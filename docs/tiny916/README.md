@@ -1,4 +1,4 @@
-# Tiny🚧VLC916🤳 — build from here
+# Tiny🚧VLC916🤳 — 🚧#buildfromhere
 
 **TÆ · Tiny Agentic Engineering · æ Laboratory · #OpenSourceware**  
 Specification v0.2 · first native product milestone 0.1 · documented 2026-12-05
@@ -6,6 +6,22 @@ Specification v0.2 · first native product milestone 0.1 · documented 2026-12-0
 TinyVLC916 is the proposed mobile 9:16 multimedia workspace built on this VLC Android fork. This directory preserves the product specification, the process that produced it, a portable project contract, validation evidence and practical handoffs.
 
 **Current evidence:** repository files inspected; schema and 34 contract fixtures validated. No Tiny Android feature, native build, real-device playback or rendered episode is demonstrated by this documentation seed.
+
+## Command prompt
+
+**🚧#buildfromhere** is the natural-language entry prompt for a human or agent continuing this project:
+
+> Inspect the current repository, applicable instructions, continuity and evidence. Complete the next bounded task within the user's established authorization, verify the actual result, and save the outcome, process and next handoff.
+
+~~~text
+>_ 🚧#buildfromhere
+Repository: MYaelMendez/vlc-
+Objective: Continue from the current verified state.
+~~~
+
+The prompt names the workflow; it is not an installed shell executable or API. Current repository state determines the next task. The prompt does not expand permissions or replace newer work with an old checklist. If blocked, record the concrete blocker and the next required input.
+
+For the current engineering handoff, the next assignment is BUILD-01. Entrepreneurs can begin with the audience and pilot brief. Use the guides below and recheck CONTINUITY.md before proceeding.
 
 ## Choose your starting point
 

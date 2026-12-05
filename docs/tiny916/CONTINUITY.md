@@ -18,6 +18,7 @@ Save the specification and the process in the repository so engineers and entrep
 - Development-time validator and 34 passing structural/semantic fixtures.
 - Corrections for unknown draft metadata, render finalization and minimum-SDK variant isolation.
 - Root README entry to make the material discoverable.
+- Principal-defined entry prompt: 🚧#buildfromhere — inspect current state, complete the next authorized task, verify and save the outcome/process/handoff.
 
 Git history and the pull request supply the exact committed revision and review state. This file is not a signature or an authorization token.
 

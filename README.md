@@ -4,7 +4,7 @@
 >
 > This independent fork now includes a reusable development specification, engineering process, portable project contract and entrepreneur guide for a mobile 9:16 multimedia workspace.
 >
-> **[Start building → docs/tiny916](docs/tiny916/README.md)** · [Engineering guide](docs/tiny916/ENGINEER_GUIDE.md) · [Entrepreneur guide](docs/tiny916/ENTREPRENEUR_GUIDE.md)
+> **[🚧#buildfromhere → docs/tiny916](docs/tiny916/README.md)** · [Engineering guide](docs/tiny916/ENGINEER_GUIDE.md) · [Entrepreneur guide](docs/tiny916/ENTREPRENEUR_GUIDE.md)
 >
 > Status: specification and contract-validation seed. Native Tiny features and APK/device results are not yet demonstrated. The upstream project documentation follows.
 

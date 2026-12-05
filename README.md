@@ -1,4 +1,16 @@
-# VLC for Android
+# Codex 🚧 · TinyVLC916🤳
+
+> **Tiny🚧VLC916🤳 · TÆ — Tiny Agentic Engineering**
+>
+> Codex leads the engineering handoff: inspect this repository, complete the next authorized increment, verify the result and preserve the process. The human remains the principal.
+>
+> This independent fork now includes a reusable development specification, engineering process, portable project contract and entrepreneur guide for a mobile 9:16 multimedia workspace.
+>
+> **[Codex 🚧#buildfromhere → docs/tiny916](docs/tiny916/README.md)** · [Engineering guide](docs/tiny916/ENGINEER_GUIDE.md) · [Entrepreneur guide](docs/tiny916/ENTREPRENEUR_GUIDE.md)
+>
+> Status: specification and contract-validation seed. Native Tiny features and APK/device results are not yet demonstrated. The upstream project documentation follows.
+
+## Upstream: VLC for Android
 
 This is the official **Android** port of [VLC](https://videolan.org/vlc/).
 

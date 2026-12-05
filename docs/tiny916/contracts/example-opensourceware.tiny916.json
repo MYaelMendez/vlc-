@@ -1,0 +1,30 @@
+{
+  "schema": "tae.motion.v1",
+  "projectId": "opensourceware-001",
+  "revision": 0,
+  "principalRef": "HUMAN://ROOT",
+  "description": "Illustrative draft only. No media is bundled. Source size and duration below are example declarations, not measured evidence. Relink, inspect and hash actual media before rendering.",
+  "canvas": {"width": 1080, "height": 1920, "fps": {"numerator": 30, "denominator": 1}},
+  "sources": [
+    {
+      "assetId": "source-001",
+      "kind": "video",
+      "displayName": "Example source — relink before render",
+      "mimeType": "video/mp4",
+      "sizeBytes": 1200000,
+      "sha256": null,
+      "durationUs": 12000000
+    }
+  ],
+  "timeline": {
+    "clips": [
+      {"clipId": "clip-001", "sourceId": "source-001", "startUs": 0, "inUs": 0, "outUs": 12000000, "fit": "contain"}
+    ]
+  },
+  "narration": {"kind": "none", "assetId": null},
+  "captions": [
+    {"startUs": 1000000, "endUs": 5000000, "text": "#OpenSourceware · Open intelligence. Human authority."}
+  ],
+  "output": {"profile": "portrait-1080p30", "width": 1080, "height": 1920, "container": "mp4", "video": "h264", "audio": "aac"},
+  "status": "missing_media"
+}

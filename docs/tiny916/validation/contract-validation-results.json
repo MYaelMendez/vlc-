@@ -1,0 +1,180 @@
+{
+  "contract": "tae.motion.v1",
+  "valid": true,
+  "errors": [],
+  "scope": "JSON structure and declared cross-field invariants only; no media availability, authorization, native playback, rendering or APK tested.",
+  "tests": [
+    {
+      "name": "illustrative missing-media draft",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "contiguous hard cut",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "gap with defined black/silent interval",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "720p output profile",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "unresolved TTS remains draft",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "unknown source size and duration stay nullable in draft",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "unknown source metadata in missing-media draft",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "ready rejects unknown size despite declared hash",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "ready rejects unknown duration despite declared hash",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "source metadata cannot be fractional",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "source duration cannot be a string",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "uninspected narration can be saved as draft",
+      "passed": true,
+      "expected": "accept"
+    },
+    {
+      "name": "ready rejects narration with unresolved duration",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "reverse source interval",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "source overrun",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "unknown asset",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "video overlap",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "approval injection",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "absolute path property",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "path used as asset identifier",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "unsafe integer",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "fractional source timestamp",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "malformed digest",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "ready without hashes",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "wrong aspect ratio",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "out-of-bounds crop",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "crop attached to contain",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "caption outside timeline",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "duplicate source id",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "MIME kind mismatch",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "duration budget",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "fake Chimera narration provider",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "duplicate JSON key",
+      "passed": true,
+      "expected": "reject"
+    },
+    {
+      "name": "NaN JSON number",
+      "passed": true,
+      "expected": "reject"
+    }
+  ],
+  "passed": 34,
+  "total": 34
+}

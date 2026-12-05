@@ -1,0 +1,90 @@
+{
+  "documentVersion": "0.2.0",
+  "observedOn": "2026-12-05",
+  "observationMethod": "Read-only repository inspection; no Android build executed.",
+  "android": {
+    "repository": "MYaelMendez/vlc-",
+    "branch": "master",
+    "commit": "b74f263fc053b480eeb071f7e1ab49c7d9dfe66d",
+    "kotlin": "2.1.20",
+    "agp": "8.13.2",
+    "compileSdk": 36,
+    "targetSdk": 36,
+    "buildTools": "36.0.0",
+    "apkModule": ":application:app",
+    "existingPlayerLibraryModule": ":application:vlc-android",
+    "medialibraryModule": ":medialibrary",
+    "gradleBootstrapVersion": "9.2.1",
+    "gradleDistributionSha256": "72f44c9f8ebcb1af43838f45ee5c4aa9c5444898b3468ab3f4af7b6076c5bc3f",
+    "vlc3": {
+      "minSdk": 17,
+      "applicationVersion": "3.7.1 Beta 2",
+      "libvlcArtifactVersion": "3.7.0",
+      "medialibraryArtifactVersion": "0.13.17",
+      "defaultNdk": "21.4.7075529",
+      "jniTestedCommit": "7cd0c151da4162aa3052fb6949ddab1436d8fafb"
+    },
+    "vlc4": {
+      "minSdk": 23,
+      "libvlcArtifactVersion": "4.0.0-eap24",
+      "defaultNdk": "28.2.13676358",
+      "jniTestedCommit": "da9a05e49b63780977b4a993e4f2705f7b1290f8"
+    }
+  },
+  "nativeResearchFork": {
+    "repository": "MYaelMendez/NEUROvlc",
+    "branch": "master",
+    "commit": "96887370e00e1e2e68110dfa6953eee606865d0b",
+    "selectedForAndroidBuild": false
+  },
+  "evidence": [
+    {
+      "path": "README.md",
+      "gitBlobSha1": "2e57bcd48310f7b1617a8e27c4975834b6a2b50e",
+      "url": "https://github.com/MYaelMendez/vlc-/blob/b74f263fc053b480eeb071f7e1ab49c7d9dfe66d/README.md"
+    },
+    {
+      "path": "settings.gradle",
+      "gitBlobSha1": "5d71894db39385e02655b991550a90bf80466786",
+      "url": "https://github.com/MYaelMendez/vlc-/blob/b74f263fc053b480eeb071f7e1ab49c7d9dfe66d/settings.gradle"
+    },
+    {
+      "path": "build.gradle",
+      "gitBlobSha1": "dd8676c5a30da55b23aa310345b5eb3bd0ad5e32",
+      "url": "https://github.com/MYaelMendez/vlc-/blob/b74f263fc053b480eeb071f7e1ab49c7d9dfe66d/build.gradle"
+    },
+    {
+      "path": "application/app/build.gradle",
+      "gitBlobSha1": "b04e1326ed8237cfeac9ed667c647400d110e605",
+      "url": "https://github.com/MYaelMendez/vlc-/blob/b74f263fc053b480eeb071f7e1ab49c7d9dfe66d/application/app/build.gradle"
+    },
+    {
+      "path": "application/vlc-android/build.gradle",
+      "gitBlobSha1": "c8712d190a1518d469a85f0f006675c46e1c2d1b",
+      "url": "https://github.com/MYaelMendez/vlc-/blob/b74f263fc053b480eeb071f7e1ab49c7d9dfe66d/application/vlc-android/build.gradle"
+    },
+    {
+      "path": "buildsystem/compile.sh",
+      "gitBlobSha1": "20fe046098c67bce8c5b8e9b9d092839fb4f9b51",
+      "url": "https://github.com/MYaelMendez/vlc-/blob/b74f263fc053b480eeb071f7e1ab49c7d9dfe66d/buildsystem/compile.sh"
+    }
+  ],
+  "requiredBuildVerification": {
+    "jdk": "17 or a compatible tested JDK; exact distribution and patch version to be captured",
+    "gradleAgpCompatibility": "Not tested. Bootstrap pins Gradle 9.2.1 while AGP docs list 8.13 minimum/default. Preserve observation and verify.",
+    "resolvedNativeEngineCommit": null,
+    "dependencyChecksumsCaptured": false,
+    "apkBuilt": false,
+    "apkSha256": null,
+    "native16kVerified": false,
+    "upstreamSecurityDeltaReviewed": false
+  },
+  "proposedProduct": {
+    "applicationId": "me.aipodcast.tinyvlc916",
+    "minSdk": 26,
+    "featureModule": ":application:tiny916",
+    "primaryAbi": "arm64-v8a",
+    "testAbi": "x86_64",
+    "branch": "feat/tinyvlc916"
+  }
+}

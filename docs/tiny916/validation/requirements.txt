@@ -1,0 +1,2 @@
+# Development-time validator used for this specification package.
+jsonschema==4.26.0

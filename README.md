@@ -1,5 +1,13 @@
 # VLC for Android
 
+> **Tiny🚧VLC916🤳 · TÆ — Tiny Agentic Engineering**
+>
+> This independent fork now includes a reusable development specification, engineering process, portable project contract and entrepreneur guide for a mobile 9:16 multimedia workspace.
+>
+> **[Start building → docs/tiny916](docs/tiny916/README.md)** · [Engineering guide](docs/tiny916/ENGINEER_GUIDE.md) · [Entrepreneur guide](docs/tiny916/ENTREPRENEUR_GUIDE.md)
+>
+> Status: specification and contract-validation seed. Native Tiny features and APK/device results are not yet demonstrated. The upstream project documentation follows.
+
 This is the official **Android** port of [VLC](https://videolan.org/vlc/).
 
 VLC on Android plays all the same files as the classical version of VLC, and features a media database

@@ -3,6 +3,12 @@
 **TinyVLC916 · TÆ · recorded 2026-12-05**  
 This is the reusable engineering process behind [specification v0.2](SPECIFICATION.md). It preserves the reasons for the work, the evidence obtained and what another team must do next.
 
+## Lead with Codex 🚧
+
+The principal's direction is to lead this project's engineering handoff with **Codex 🚧**. Use the copyable prompt `>_ Codex 🚧#buildfromhere` to connect human intent to the repository's current state, the next authorized increment, verification and a saved handoff.
+
+Keep the roles explicit: the human is the principal; Codex is the engineering collaborator; TinyVLC916 is the product under development; the media engines and future cinematic-agent adapters are product capabilities. Naming Codex as the engineering lead does not establish an embedded runtime integration.
+
 ## Entry prompt: 🚧#buildfromhere
 
 The principal named **🚧#buildfromhere** as the command prompt for this process. It gives the repository's start-here page an actionable meaning: resume from what is actually present and carry the next bounded increment through verification and handoff.

@@ -1,7 +1,18 @@
-# Engineering guide: first native Tiny Player
+# Codex 🚧 — engineering the first native Tiny Player
 
 **Goal:** make the first working Android increment from the [specification](SPECIFICATION.md).  
 **Current state:** documentation and contract-validation seed; native integration and APK/device gates are unrun.
+
+## Copy the engineering prompt
+
+~~~text
+>_ Codex 🚧#buildfromhere
+Read docs/tiny916/CONTINUITY.md and applicable repository instructions.
+Resume the next authorized engineering task from current evidence.
+Verify the actual result; save the process, evidence and next handoff.
+~~~
+
+Codex is the lead engineering collaborator for this handoff. The human remains the principal. This copyable prompt uses the existing task authorization and does not install a command or an in-app agent runtime.
 
 ## 1. Get the documentation and isolate implementation
 

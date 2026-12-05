@@ -1,20 +1,22 @@
-# Tiny🚧VLC916🤳 — 🚧#buildfromhere
+# Codex 🚧 · Build TinyVLC916🤳
 
 **TÆ · Tiny Agentic Engineering · æ Laboratory · #OpenSourceware**  
 Specification v0.2 · first native product milestone 0.1 · documented 2026-12-05
 
-TinyVLC916 is the proposed mobile 9:16 multimedia workspace built on this VLC Android fork. This directory preserves the product specification, the process that produced it, a portable project contract, validation evidence and practical handoffs.
+**Codex 🚧 leads the engineering workflow. The human directs and retains authority.** TinyVLC916 is the proposed mobile 9:16 multimedia workspace built on this VLC Android fork. This directory preserves the product specification, the process that produced it, a portable project contract, validation evidence and practical handoffs.
+
+Codex is the engineering collaborator working on the repository. TinyVLC916 is the product being developed; LibVLC and the planned FFmpeg adapter provide its media capabilities. This positioning does not claim an embedded Codex runtime or completed native integration.
 
 **Current evidence:** repository files inspected; schema and 34 contract fixtures validated. No Tiny Android feature, native build, real-device playback or rendered episode is demonstrated by this documentation seed.
 
 ## Command prompt
 
-**🚧#buildfromhere** is the natural-language entry prompt for a human or agent continuing this project:
+**🚧#buildfromhere** is the natural-language entry prompt. Lead the engineering handoff with Codex:
 
 > Inspect the current repository, applicable instructions, continuity and evidence. Complete the next bounded task within the user's established authorization, verify the actual result, and save the outcome, process and next handoff.
 
 ~~~text
->_ 🚧#buildfromhere
+>_ Codex 🚧#buildfromhere
 Repository: MYaelMendez/vlc-
 Objective: Continue from the current verified state.
 ~~~

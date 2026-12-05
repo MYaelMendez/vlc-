@@ -19,6 +19,7 @@ Save the specification and the process in the repository so engineers and entrep
 - Corrections for unknown draft metadata, render finalization and minimum-SDK variant isolation.
 - Root README entry to make the material discoverable.
 - Principal-defined entry prompt: 🚧#buildfromhere — inspect current state, complete the next authorized task, verify and save the outcome/process/handoff.
+- Principal-directed positioning: lead with Codex 🚧 as the engineering collaborator; copyable handoff prompt `>_ Codex 🚧#buildfromhere`. Human authority and the native implementation backlog remain explicit.
 
 Git history and the pull request supply the exact committed revision and review state. This file is not a signature or an authorization token.
 

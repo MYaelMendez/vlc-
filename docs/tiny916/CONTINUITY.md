@@ -21,6 +21,7 @@ Save the specification and the process in the repository so engineers and entrep
 - Principal-defined entry prompt: 🚧#buildfromhere — inspect current state, complete the next authorized task, verify and save the outcome/process/handoff.
 - Principal-directed positioning: lead with Codex 🚧 as the engineering collaborator; copyable handoff prompt `>_ Codex 🚧#buildfromhere`. Human authority and the native implementation backlog remain explicit.
 - Selected æ Studio plugin prepared a proposed environment descriptor. Original structured response values are preserved in environment.proposed.json; the [Studio handoff](STUDIO.md) records independently observed repository evidence and keeps native providers unbound.
+- Principal introduced TinyLibVLC916🛸🛸🛸. Decision D16 and the specification record the proposed host-side PlaybackPort adapter name, preserving TinyVLC916 as the workspace, upstream LibVLC and existing VLC player ownership. Native implementation remains pending.
 
 Git history and the pull request supply the exact committed revision and review state. This file is not a signature or an authorization token.
 

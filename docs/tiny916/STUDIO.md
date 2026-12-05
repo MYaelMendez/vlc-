@@ -24,7 +24,7 @@ The repository contains specification v0.2, build observations, engineering and 
 | Human principal | Direction and authority | Established by the user, outside imported project data |
 | Codex 🚧 | Inspect, implement, verify and preserve the handoff | Engineering collaborator; no embedded runtime claimed |
 | TinyVLC916🤳 | Mobile cinema workspace | Product specification and documentation seed |
-| LibVLC | Product playback | Planned Tiny integration; no Studio binding |
+| TinyLibVLC916🛸 | Host-side playback integration over the existing VLC service and upstream LibVLC engine | Proposed adapter name; native implementation and Studio binding pending |
 | TinyFFMPEG916 | Media transformations and rendering | Future adapter; no Studio binding |
 | Narration adapter / aiPODCAST.me | Durable narration and later distribution workflow | Future implementation; publishing is separately authorized |
 

@@ -83,6 +83,7 @@ Repeat the clean build before asserting repeatability. Bit-for-bit reproducibili
 - application/vlc-android is the existing VLC library.
 - application/tiny916 is the proposed feature library.
 - The host supplies PlaybackPort/AssetPort implementations to the feature.
+- TinyLibVLC916 is the proposed name for the host-side PlaybackPort adapter over the existing VLC service. It does not require an additional module or player instance.
 - The feature must not depend on the APK host.
 - Preserve the existing service's player ownership and surface/audio-focus lifecycle.
 

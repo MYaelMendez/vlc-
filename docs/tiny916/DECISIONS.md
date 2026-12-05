@@ -21,8 +21,11 @@ These are selected design decisions, not completed implementations. Source obser
 | D13 | Rendering and publishing are independent actions | A produced file does not imply permission to distribute | Only an explicit standing grant may combine them within its stated scope |
 | D14 | FFmpeg adapter selected through a build/ABI/license gate | Wrapper availability does not prove a shippable mobile runtime | Candidate build/cancellation/device evidence establishes the appropriate adapter |
 | D15 | Keep this seed self-contained under docs/tiny916 | Allows immediate reuse without pretending native integration exists | Implementation moves canonical contracts into the production source layout |
+| D16 | Name the proposed host-side PlaybackPort adapter TinyLibVLC916; retain TinyVLC916 as the workspace and LibVLC as the upstream engine | Gives the principal's new name a specific responsibility while preserving existing player ownership and dependency direction | Native dependency inspection determines package placement; a separate module requires an additional justified decision |
 
 ## Decision-change record
+
+**2026-12-05 · D16:** the principal introduced TinyLibVLC916🛸🛸🛸. This documentation interprets it as the playback integration name. Capability identifiers, project schema, upstream engine and proposed application ID remain unchanged. No native implementation or binding is established by this record.
 
 For a change, record:
 

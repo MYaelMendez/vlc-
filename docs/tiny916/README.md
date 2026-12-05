@@ -5,7 +5,7 @@ Specification v0.2 · first native product milestone 0.1 · documented 2026-12-0
 
 **Codex 🚧 leads the engineering workflow. The human directs and retains authority.** TinyVLC916 is the proposed mobile 9:16 multimedia workspace built on this VLC Android fork. This directory preserves the product specification, the process that produced it, a portable project contract, validation evidence and practical handoffs.
 
-Codex is the engineering collaborator working on the repository. TinyVLC916 is the product being developed; LibVLC and the planned FFmpeg adapter provide its media capabilities. This positioning does not claim an embedded Codex runtime or completed native integration.
+Codex is the engineering collaborator working on the repository. TinyVLC916 is the product being developed. **TinyLibVLC916🛸** names its proposed playback integration with the upstream LibVLC engine; TinyFFMPEG916 names the planned transformation/rendering adapter. These names identify architectural responsibilities, not completed native integrations or an embedded Codex runtime.
 
 **Current evidence:** repository files inspected; schema and 34 contract fixtures validated. No Tiny Android feature, native build, real-device playback or rendered episode is demonstrated by this documentation seed.
 

@@ -16,6 +16,7 @@
 | Studio preparation response | Proposed status, null grant/revision, empty bindings and not_started execution preserved |
 | Mermaid/code-fence balance | Passed |
 | Independent architecture and handoff review | Completed; nullable draft metadata, finalization state, variant minimum-SDK isolation and Python environment instructions corrected |
+| TinyLibVLC916 naming and dependency review | Proposed host-side adapter; feature-owned port and existing player ownership preserved in the documentation |
 
 ## Environment
 
@@ -26,7 +27,7 @@
 
 ## Repository-document check
 
-The contract suite was rerun from the repository-root layout after the seed moved to docs/tiny916. All 34 fixtures passed. After adding the Studio handoff, all 50 relative links in the seed and the new root README entry resolve, including six heading anchors, and all five JSON files parse. The earlier Python syntax and 19 specification-reference checks apply to unchanged validator/specification content. Markdown code fences remain balanced. Existing upstream README links were outside this documentation-link check.
+The contract suite was rerun from the repository-root layout after the seed moved to docs/tiny916. All 34 fixtures passed. After adding the Studio handoff, all 50 relative links in the seed and the new root README entry resolve, including six heading anchors, and all five JSON files parse. The TinyLibVLC916 naming update rechecked those document links, JSON parsing, code fences and the 19 specification source-register references. The contract schema and validator are unchanged; their earlier fixture and Python syntax results are retained, not presented as a new native integration test. Existing upstream README links were outside this documentation-link check.
 
 The Studio descriptor preserves the preparation tool's original structured response values. It has no attached execution authorization, source revision or bound capabilities. GitHub source evidence is recorded separately in STUDIO.md. This verifies a prepared document, not a connected or executing environment.
 

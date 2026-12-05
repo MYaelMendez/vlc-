@@ -127,6 +127,16 @@ Tiny must not depend on the APK host. The feature defines interfaces; host adapt
 
 Proposed ports: **PlaybackPort**, **AssetPort**, **ProjectRepository**, **ProposalService**, **CapabilityRegistry**. Later introduce **RenderPort**, **NarrationPort** and **PublishingPort** when their implementations exist. Domain types must not expose LibVLC objects, Android Views or provider credentials.
 
+### TinyLibVLC916 · playback integration
+
+**TinyLibVLC916🛸** is the proposed name for the host-side playback adapter implementing the feature-owned PlaybackPort. TinyVLC916 remains the mobile workspace; LibVLC remains the upstream engine. The host composes the adapter with the existing VLC playback service, preserving that service's player ownership, media-session, audio-focus and surface lifecycle.
+
+The adapter translates typed playback requests and reports confirmed state, metadata where available, and explicit errors. AssetPort retains responsibility for resolving local asset handles and storage grants. Reuse the existing player boundary; do not create a parallel player merely to satisfy the name. Keep LibVLC-specific types inside the integration boundary.
+
+This naming decision does not introduce a Gradle module, published package, engine fork, new capability identifier or working runtime binding. Keep media.inspect, media.play, media.pause and media.seek stable. Choose the implementation package after baseline reproduction and dependency inspection. TinyFFMPEG916 remains the separately planned transformation/rendering adapter.
+
+### Application packaging
+
 Use the distinct proposed application ID **me.aipodcast.tinyvlc916**, with a debug suffix for developer builds. The packaging task must consistently update application ID-derived provider authorities, intents, resources and output names. The current upstream debug build appends .debug [R3]; a namespace rename alone will not make an independent application.
 
 Choose the Tiny build selector after inspecting the existing variant graph. Its support-floor and branding configuration must not accidentally modify the retained upstream build. Scope the API-26 Tiny feature dependency to Tiny variants, or demonstrate another arrangement that cannot raise the upstream API-17 variant's effective minimum through manifest merging. Record the actual task names in BUILD-02 rather than inventing a runnable variant command here.
@@ -230,9 +240,9 @@ These are **proposed internal API identifiers**, not existing VLC, FFmpeg or MCP
 
 | Capability | Provider | Inputs / result | First milestone |
 | --- | --- | --- | --- |
-| media.inspect | LibVLC/Android adapter; FFprobe later | Asset handle → available metadata and warnings | 0.1 |
-| media.play / media.pause | Existing VLC playback boundary | Resolved handle / player session → confirmed state | 0.1 |
-| media.seek | Playback adapter | Session and positionUs → acknowledged seek/state | 0.1 |
+| media.inspect | TinyLibVLC916 / Android metadata adapters; FFprobe later | Asset handle → available metadata and warnings | 0.1 |
+| media.play / media.pause | TinyLibVLC916 → existing VLC playback boundary | Resolved handle / player session → confirmed state | 0.1 |
+| media.seek | TinyLibVLC916 playback adapter | Session and positionUs → acknowledged seek/state | 0.1 |
 | project.save | Local repository | Validated revision → persisted project reference | 0.1 |
 | timeline.compose / timeline.diff | TÆ domain | Base revision and typed edits → proposed revision and diff | Manual 0.1; agent 0.4 |
 | media.render | TinyFFMPEG916 | Frozen approved plan → job and verified artifacts | 0.2 |
